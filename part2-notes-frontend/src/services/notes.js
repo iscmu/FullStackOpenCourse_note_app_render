@@ -1,9 +1,13 @@
 import axios from 'axios'
-const baseUrl = 'http://localhost:3001/api/notes'
+// dev
+//const baseUrl = 'http://localhost:3001/notes'
+
+// prod
+const baseUrl = '/api/notes'
 
 const getAll = () => {
   const request = axios.get(baseUrl)
-  return request.then(response => response.data)
+  return request.then((response) => response.data)
 }
 
 const create = (newObject) => {
